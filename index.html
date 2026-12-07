@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harikrishnan O M – Python Developer & QA Engineer</title>
+<meta name="description" content="Portfolio of Harikrishnan O M: Python developer and QA tester in Bengaluru. Builds Django and Flask apps and tests software manually and with automation.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌌</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --space:#05060f; --glass:rgba(16,14,40,.62); --ink:#eceeff; --muted:#a3a8d1; --line:rgba(150,140,255,.22);
+  --violet:#8b6cff; --cyan:#58e0ff; --pink:#ff6fae; --pass:#5af0b5;
+  --display:"Sora",system-ui,sans-serif; --body:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem;color-scheme:dark}
+body{margin:0;background:radial-gradient(1200px 700px at 78% 6%,#1b1450 0%,transparent 60%),radial-gradient(900px 600px at 5% 70%,#2a0f3d 0%,transparent 60%),var(--space);background-attachment:fixed;color:var(--ink);font:400 1.0625rem/1.65 var(--body)}
+#galaxy{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+nav,main,footer{position:relative;z-index:1}
+a{color:var(--cyan);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:6px}
+.wrap{max-width:60rem;margin:0 auto;padding:0 1.5rem}
+h1,h2,h3{font-family:var(--display);line-height:1.12;margin:0}
+h2{font-size:1.85rem;margin-bottom:1.5rem}
+h3{font-size:1.2rem}
+p{margin:0 0 1rem;max-width:68ch}
+
+nav{position:sticky;top:0;z-index:5;background:rgba(5,6,15,.6);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:3.5rem}
+nav ul{display:flex;gap:1.25rem;list-style:none;margin:0;padding:0;font-size:.95rem}
+nav ul a{color:var(--muted);text-decoration:none}
+nav ul a:hover{color:var(--ink)}
+.brand{font:700 1.05rem var(--display);color:var(--ink);text-decoration:none}
+
+.hero{padding:5rem 0 4rem}
+.hero h1{font-size:clamp(2.6rem,8vw,4.8rem);letter-spacing:-.03em;background:linear-gradient(100deg,#fff 20%,#c9bcff 55%,var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .role{font-size:1.25rem;color:var(--muted);margin:1rem 0 2rem;max-width:34rem}
+.run{background:var(--glass);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:12px;font:400 .93rem/1.9 var(--mono);padding:1rem 1.4rem 1.1rem;max-width:42rem;list-style:none;margin:0;box-shadow:0 0 60px rgba(139,108,255,.15)}
+.run .head{color:var(--muted);border-bottom:1px dashed var(--line);margin-bottom:.5rem;padding-bottom:.4rem}
+.run .head b{color:var(--violet);font-weight:500}
+.run li{display:flex;gap:.9rem;align-items:baseline}
+.run .tag{flex:none;color:var(--pass);font-weight:500;font-size:.8rem;border:1px solid rgba(90,240,181,.4);padding:0 .5rem;border-radius:4px}
+.run .sum{margin-top:.5rem;padding-top:.5rem;border-top:1px dashed var(--line);color:var(--muted)}
+.run .sum b{color:var(--pass);font-weight:500}
+.js .run li{opacity:0;transform:translateY(6px);animation:in .35s ease forwards;animation-delay:calc(var(--i)*.28s + .2s)}
+@keyframes in{to{opacity:1;transform:none}}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
+.btn{display:inline-block;padding:.65rem 1.2rem;border-radius:8px;font:500 1rem var(--body);text-decoration:none;border:1px solid var(--line);color:var(--ink);background:rgba(255,255,255,.04);cursor:pointer}
+.btn.primary{background:linear-gradient(100deg,var(--violet),#5a7bff);border-color:transparent;color:#fff}
+.btn:hover{filter:brightness(1.15)}
+#regen .dot{display:inline-block;width:.55rem;height:.55rem;border-radius:50%;background:var(--pink);margin-right:.5rem}
+
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+.job{display:grid;grid-template-columns:11rem 1fr;gap:1.5rem}
+.job .when{color:var(--muted);font-size:.95rem}
+.job ul{margin:.75rem 0 0;padding-left:1.1rem}
+.job li{margin-bottom:.45rem;max-width:68ch}
+
+.proj{background:var(--glass);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:12px;padding:1.5rem;margin-bottom:1.25rem}
+.proj .tagline{color:var(--muted);font-size:.9rem;margin-left:.5rem;font-family:var(--body);font-weight:400}
+.stack{display:flex;flex-wrap:wrap;gap:.4rem;margin:.75rem 0 1rem;padding:0;list-style:none}
+.stack li{font:400 .8rem var(--mono);border:1px solid var(--line);border-radius:4px;padding:.1rem .5rem;color:var(--cyan)}
+.proj ul:not(.stack){padding-left:1.1rem;margin:0}
+
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.75rem 2rem}
+.skills h3{font-size:1.05rem;margin-bottom:.4rem}
+.skills p{color:var(--muted);margin:0}
+.edu{display:grid;gap:1.25rem}
+.edu div{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.edu span{color:var(--muted)}
+
+footer{padding:3.5rem 0 4rem;border-top:1px solid var(--line)}
+footer h2{font-size:2.1rem}
+.links{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+small{color:var(--muted);display:block;margin-top:2.5rem}
+
+@media (max-width:640px){nav ul{display:none}.job{grid-template-columns:1fr;gap:.25rem}.hero{padding-top:3rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .run li{animation:none;opacity:1;transform:none}}
+</style>
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<canvas id="galaxy" aria-hidden="true"></canvas>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Harikrishnan O M</a>
+    <ul>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="top">
+  <header class="hero">
+    <div class="wrap">
+      <h1>Harikrishnan O M</h1>
+      <p class="role">Python developer and QA tester in Bengaluru. I build web apps, then test them until they hold up.</p>
+      <ul class="run" aria-label="Highlights">
+        <li class="head"><span><b>&gt;</b> what has Harikrishnan shipped?</span></li>
+        <li style="--i:0"><span class="tag">PASS</span><span>Campus ERP built in Django, live at 2 institutions</span></li>
+        <li style="--i:1"><span class="tag">PASS</span><span>1000+ student records served in production</span></li>
+        <li style="--i:2"><span class="tag">PASS</span><span>Razorpay fee collection with role-based access</span></li>
+        <li style="--i:3"><span class="tag">PASS</span><span>Manual and automation testing in an Agile team</span></li>
+        <li style="--i:4" class="sum"><span><b>4 passed</b>, 0 failed. Open to QA and Python roles.</span></li>
+      </ul>
+      <div class="cta">
+        <a class="btn primary" href="#contact">Get in touch</a>
+        <a class="btn" href="https://github.com/hari-krishnan-om">View GitHub</a>
+        <button class="btn" id="regen" type="button"><span class="dot"></span>Generate new galaxy</button>
+      </div>
+    </div>
+  </header>
+
+  <section id="about">
+    <div class="wrap">
+      <h2>About</h2>
+      <p>I'm a Software Application Development graduate with hands-on experience in quality assurance, networking and software deployment using Python and Java.</p>
+      <p>I work well alone or in a team, pick up new tools quickly, and explain defects and progress clearly to people across functions. I'm currently pursuing an MCA at Bangalore University.</p>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+      <article class="job">
+        <div class="when">May 2026 – Nov 2026<br>Remote, Bangalore</div>
+        <div>
+          <h3>QA &amp; Testing Intern, Skeme Tech Pvt. Ltd.</h3>
+          <ul>
+            <li>Ran manual and automation tests to verify functionality and catch defects early.</li>
+            <li>Designed, executed and maintained functional and integration test cases following team guidelines.</li>
+            <li>Followed SDLC practices and QA standards across testing cycles in an Agile environment.</li>
+            <li>Debugged issues across production and internal tools, and documented defects so they could be fixed quickly.</li>
+            <li>Retested fixes to confirm they worked before release.</li>
+            <li>Reported testing progress and defect status to teammates, using Git version control and code review.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <article class="proj">
+        <h3>Campus ERP Platform<span class="tagline">Freelance</span></h3>
+        <ul class="stack"><li>Django</li><li>Python</li><li>MySQL</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Razorpay</li></ul>
+        <ul>
+          <li>Designed and built a full-stack college management system from the ground up. It is in live use at 2 institutions, including Christ College Kattappana, handling student records and daily administrative work.</li>
+          <li>Built role-based access for students, faculty and admins, with a dashboard for each role and Razorpay-backed fee collection. It serves 1000+ student records.</li>
+        </ul>
+        <p style="margin:1rem 0 0"><a href="https://christcollegekattappana.in">Visit christcollegekattappana.in</a></p>
+      </article>
+      <article class="proj">
+        <h3>Company Management System</h3>
+        <ul class="stack"><li>Python</li><li>Flask</li></ul>
+        <p style="margin:0">A company management system built with Python and Flask.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div><h3>Programming</h3><p>Python, Java</p></div>
+        <div><h3>Testing and QA</h3><p>Software testing, quality assurance, automation, debugging</p></div>
+        <div><h3>Cloud and networking</h3><p>AWS, Microsoft Azure, Cisco, networking</p></div>
+        <div><h3>Tools and practices</h3><p>Cisco Packet Tracer, code review, Agile, SDLC, Microsoft Excel</p></div>
+        <div><h3>Working style</h3><p>Communication, collaboration, problem-solving, time management, attention to detail, adaptability</p></div>
+        <div><h3>Languages</h3><p>English (proficient), Malayalam (native), Tamil (proficient)</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="wrap">
+      <h2>Education</h2>
+      <div class="edu">
+        <div><p style="margin:0"><strong>Master of Computer Applications (MCA)</strong><br>Bangalore University, Distance Education. GPA 7.06/10</p><span>2025 – 2027 (expected)</span></div>
+        <div><p style="margin:0"><strong>Bachelor of Computer Applications (BCA)</strong><br>Mahatma Gandhi University, Kerala. GPA 7.0/10</p><span>2022 – 2025</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Let’s work together</h2>
+    <p>I’m looking for QA and Python development roles. Email is the fastest way to reach me.</p>
+    <div class="links">
+      <a class="btn primary" href="mailto:hariconnect04@gmail.com">hariconnect04@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/harikrishnan-o-m-bb6082233">LinkedIn</a>
+      <a class="btn" href="https://github.com/hari-krishnan-om">GitHub</a>
+    </div>
+    <small>© 2026 Harikrishnan O M</small>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var cv=document.getElementById("galaxy"),cx=cv.getContext("2d");
+  var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var W,H,DPR,stars,parts,arms,twist,hue,rot=0,mx=0,my=0,tx=0,ty=0;
+  var palettes=[[265,190,330],[210,280,170],[320,260,40],[160,200,290]];
+  function rnd(a,b){return a+Math.random()*(b-a)}
+  function gauss(){return (Math.random()+Math.random()+Math.random()-1.5)/1.5}
+  function build(){
+    DPR=Math.min(devicePixelRatio||1,2);
+    W=cv.width=innerWidth*DPR;H=cv.height=innerHeight*DPR;
+    var n=innerWidth<700?900:1800;
+    arms=Math.floor(rnd(2,5));twist=rnd(2.2,4.2);
+    hue=palettes[Math.floor(Math.random()*palettes.length)];
+    var R=Math.max(W,H)*0.55;
+    parts=[];
+    for(var i=0;i<n;i++){
+      var r=Math.pow(Math.random(),1.6)*R, arm=Math.floor(Math.random()*arms);
+      var a=arm*(Math.PI*2/arms)+r/R*twist+gauss()*(0.35-r/R*0.15);
+      var s=gauss()*r*0.06;
+      parts.push({r:r,a:a,dx:s,dy:gauss()*r*0.05,size:rnd(.6,1.9)*DPR,h:hue[Math.floor(Math.random()*3)],t:rnd(0,6.28),k:r/R});
+    }
+    stars=[];
+    for(var j=0;j<220;j++)stars.push({x:Math.random()*W,y:Math.random()*H,s:rnd(.4,1.3)*DPR,t:rnd(0,6.28)});
+  }
+  function frame(t){
+    cx.clearRect(0,0,W,H);
+    tx+=(mx-tx)*.04;ty+=(my-ty)*.04;
+    for(var j=0;j<stars.length;j++){
+      var st=stars[j],al=.35+.35*Math.sin(t*.0012+st.t);
+      cx.fillStyle="rgba(235,238,255,"+al+")";
+      cx.fillRect(st.x-tx*6,st.y-ty*6,st.s,st.s);
+    }
+    var cxp=W*0.72-tx*18*DPR,cyp=H*0.38-ty*18*DPR,tilt=.42;
+    cx.globalCompositeOperation="lighter";
+    var g=cx.createRadialGradient(cxp,cyp,0,cxp,cyp,Math.max(W,H)*.2);
+    g.addColorStop(0,"hsla("+hue[0]+",90%,70%,.35)");g.addColorStop(1,"hsla("+hue[0]+",90%,50%,0)");
+    cx.fillStyle=g;cx.fillRect(0,0,W,H);
+    for(var i=0;i<parts.length;i++){
+      var p=parts[i],a=p.a+rot*(1.2-p.k*.8);
+      var x=Math.cos(a)*p.r+p.dx,y=Math.sin(a)*p.r*tilt+p.dy;
+      var al2=(.75-p.k*.45)*(.7+.3*Math.sin(t*.002+p.t));
+      cx.fillStyle="hsla("+p.h+",90%,"+(78-p.k*25)+"%,"+al2+")";
+      cx.beginPath();cx.arc(cxp+x,cyp+y,p.size,0,6.283);cx.fill();
+    }
+    cx.globalCompositeOperation="source-over";
+    if(!reduce){rot+=.0006;requestAnimationFrame(frame)}
+  }
+  function start(){build();if(reduce)frame(0);else requestAnimationFrame(frame)}
+  addEventListener("mousemove",function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+  var rt;addEventListener("resize",function(){clearTimeout(rt);rt=setTimeout(function(){build();if(reduce)frame(0)},200)});
+  document.getElementById("regen").addEventListener("click",function(){build();if(reduce)frame(0)});
+  start();
+})();
+</script>
+</body>
+</html>
